@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f6fc;
+  color: #142d49;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#root {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 16px 12px;
+}
