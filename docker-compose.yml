@@ -1,0 +1,12 @@
+services:
+  mahsa-links:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: mahsa-links
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:3002:80"
