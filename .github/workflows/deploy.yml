@@ -48,7 +48,7 @@ jobs:
           zip -qr ../release.zip .
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: mahsa-links-release
           path: release.zip
@@ -64,7 +64,7 @@ jobs:
 
     steps:
       - name: Download build artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: mahsa-links-release
 
